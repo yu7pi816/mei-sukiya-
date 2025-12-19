@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>漢に二言なし</title>
+<style>
+/* 画面全体を中央配置 */
+body {
+display: flex;
+justify-content: center;
+align-items: center;
+height: 100vh;
+margin: 0;
+background-color: #f0f0f0;
+}
+
+/* 押しボタン風の可愛い緑ボタン */
+.btn-style5 {
+display: inline-block;
+font-weight: 600;
+text-align: center;
+text-decoration: none;
+cursor: pointer;
+border: none;
+background-color: #b1dd8b;
+color: white;
+box-shadow: 0 4px 0 color-mix(in srgb, #b1dd8b 80%, black);
+transition: transform 0.1s, box-shadow 0.1s;
+}
+.btn-style5:hover {
+transform: translateY(-2px);
+box-shadow: 0 6px 0 color-mix(in srgb, #b1dd8b 80%, black);
+}
+.btn-style5:active {
+transform: translateY(2px);
+box-shadow: 0 2px 0 color-mix(in srgb, #b1dd8b 80%, black);
+}
+
+/* サイズ */
+.size-small { font-size: 0.875rem; padding: 0.5em 1em; }
+.size-medium { font-size: 1rem; padding: 0.75em 1.5em; }
+.size-large { font-size: 1.125rem; padding: 1em 2em; }
+
+/* 幅 */
+.width-full { display: block; width: 80%; box-sizing: border-box; max-width: 300px; }
+
+/* 角の丸み */
+.radius-large { border-radius: 50px; }
+</style>
+</head>
+<body>
+<button id="loveButton" class="btn-style5 size-large width-full radius-large">
+私が誰好きかって？
+</button>
+
+<script>
+const button = document.getElementById('loveButton');
+button.addEventListener('click', () => {
+alert('めい、好きやー。');
+});
+</script>
+</body>
+</html>
